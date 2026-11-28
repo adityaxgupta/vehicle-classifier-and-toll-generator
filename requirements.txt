@@ -1,3 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.5.0; sys_platform == 'linux'
+torchvision>=0.20.0; sys_platform == 'linux'
 streamlit
 tensorflow-cpu
 ultralytics
